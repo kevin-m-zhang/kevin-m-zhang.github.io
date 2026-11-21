@@ -24,7 +24,7 @@ announcements:
 #   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello! I am a BS/MS student at the [University of Washington](https://www.cs.washington.edu/) studying computer science. I am a student researcher at [AI2](https://allenai.org/) on the Open Ecosystem team. I currently work on medical multimodal reasoning, large-scale data curation, and benchmarking with [Wisdom Ikezogwo](https://wisdomikezogwo.github.io/) under [James Park](https://jaesungpark96.github.io/), [Prof. Ranjay Krishna](https://www.ranjaykrishna.com/index.html), and [Prof. Linda Shapiro](https://homes.cs.washington.edu/~shapiro/). I also work on applications of medical AI under [Dr. Jay Pal](https://www.uwmedicine.org/bios/jay-pal).
+Hello! I am a first-year medical student (M1) at [Harvard Medical School](https://hms.harvard.edu/). I studied computer science as a BS/MS student at the [University of Washington](https://www.cs.washington.edu/). I am a student researcher at [AI2](https://allenai.org/) on the Open Ecosystem team. I currently work on medical multimodal reasoning, large-scale data curation, and benchmarking with [Wisdom Ikezogwo](https://wisdomikezogwo.github.io/) under [James Park](https://jaesungpark96.github.io/), [Prof. Ranjay Krishna](https://www.ranjaykrishna.com/index.html), and [Prof. Linda Shapiro](https://homes.cs.washington.edu/~shapiro/). I also work on applications of medical AI under [Dr. Jay Pal](https://www.uwmedicine.org/bios/jay-pal).
 
 My research interests include:
 
